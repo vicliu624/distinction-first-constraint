@@ -143,19 +143,28 @@ distinction-first-constraint/
 ├─ CHANGELOG.md
 ├─ ROADMAP.md
 ├─ docs/
+│  ├─ philosophy/
+│  ├─ engineering/
+│  └─ protocols/
 ├─ skills/
 ├─ prompts/
 ├─ templates/
 ├─ examples/
 ├─ tests/
 └─ src/
-````
+```
 
 ### 目录说明
 
 #### `docs/`
 
 思想说明、哲学基础、工程原则、反模式与长期论述。
+
+其中：
+
+- `docs/philosophy/` 放哲学背景与问题意识
+- `docs/engineering/` 放工程说明、实践导向文档
+- `docs/protocols/` 放可执行协议，定义输入、输出、分类、阻断条件与放行条件
 
 #### `skills/`
 
@@ -180,6 +189,25 @@ distinction-first-constraint/
 #### `src/`
 
 用于构建、检查、评估与导出不同版本 skill 的辅助脚本。
+
+## 当前协议层
+
+当前已经显式外化的核心协议包括：
+
+- [docs/protocols/distinction-protocol.md](docs/protocols/distinction-protocol.md)：规定一次区分分析的标准输入、标准输出、放行结果与阻断条件。
+- [docs/protocols/specification-regression-protocol.md](docs/protocols/specification-regression-protocol.md)：规定新答复如何归类为补充、澄清、局部修正或根本变化。
+- [docs/protocols/structure-change-protocol.md](docs/protocols/structure-change-protocol.md)：规定何时必须宣布结构变化，以及如何冻结旧推进。
+- [docs/protocols/decision-required-protocol.md](docs/protocols/decision-required-protocol.md)：规定什么问题必须升级为待裁决点，AI 在裁决前不得擅自决定什么。
+
+与这些协议配套的模板包括：
+
+- [templates/distinction-report.md](templates/distinction-report.md)
+- [templates/specification-baseline.md](templates/specification-baseline.md)
+- [templates/semantic-drift-report.md](templates/semantic-drift-report.md)
+- [templates/structural-change-report.md](templates/structural-change-report.md)
+- [templates/decision-required-record.md](templates/decision-required-record.md)
+- [templates/minimal-externalization-plan.md](templates/minimal-externalization-plan.md)
+- [templates/terminology-verdict.md](templates/terminology-verdict.md)
 
 ## 使用方式
 
